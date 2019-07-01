@@ -1,12 +1,12 @@
 * git fetch - download objects and refs from repository - e.g. update new branches 
 
 * Git global setup
-	git config --global user.name "Roy Ben Yosef"
-	git config --global user.email "royb@cyber-ark.co.il"
+	git config --global user.name "user"
+	git config --global user.email "email"
 
 * Create a new repository
 
-	git clone http://10.10.7.220/NEO/SecureAuditConsumerLib.git
+	git clone <repo>
 	cd SecureAuditConsumerLib
 	touch README.md
 	git add README.md
@@ -16,14 +16,14 @@
 * from Existing folder
 	cd existing_folder
 	git init
-	git remote add origin http://10.10.7.220/NEO/SecureAuditConsumerLib.git
+	git remote add origin <repo>
 	git add .
 	git commit -m "Initial commit"
 	git push -u origin master
 
 * Existing Git repository
 	cd existing_repo
-	git remote add origin http://10.10.7.220/NEO/SecureAuditConsumerLib.git
+	git remote add origin <repo>
 	git push -u origin --all
 	git push -u origin --tags
 	
