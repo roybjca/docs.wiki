@@ -29,7 +29,8 @@
 	
 * Diff, Merges
 	git diff [file name] (show all diffs)
-	git checkout .  <- undo/disacrd/drop all local changes
+
+* undo/disacrd/drop all local changes: git checkout
 	
 * Adding new files:
 	git add --all : add new local files
